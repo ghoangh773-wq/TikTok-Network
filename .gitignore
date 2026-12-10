@@ -1,0 +1,19 @@
+# Bảo mật tuyệt đối: không đẩy công cụ tạo key lên GitHub
+QuanLy_Key_Admin/
+*Tao_Key*
+*Danh_Sach_Key*
+
+# Build artifacts & cache
+SocialDownloaderCS/bin/
+SocialDownloaderCS/obj/
+TikTok_Network_Portable/
+TikTok_Network_Portable.zip
+TikTok_Network_Portable.rar
+Tai Video Cac Nen Tang/
+HongguoStandaloneCS/
+Launch_Hongguo_App.bat
+.edge_profile/
+.edge_profile_tiktok/
+__pycache__/
+*.pyc
+*.log
